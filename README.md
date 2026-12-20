@@ -25,6 +25,7 @@ I'm Faysal Molla, a full-stack JavaScript and AI developer based in Khulna, Bang
 - [LikeLive](https://github.com/NextFaysal/likelive) — real-time video calling with LiveKit, AI transcription and cloud recording
 - [Advance Ecommerce](https://github.com/NextFaysal/advance-ecommerce) — Bangladesh-first ecommerce platform monorepo (in development)
 - [Kiron](https://demo.kiron.com.bd/) — Bangla e-commerce storefront, my latest e-commerce project
+- [Ghurte Jabo](https://ghurtejabo.com/) — Bangladesh & international tour and travel platform: tour packages, visas, air tickets and hotels
 - Organisation websites: [Coastal Aid](https://coastalaid.org/), [Greenman](https://greenmanbd.org/), [Nowsher Asiya Foundation](https://nowsherasiyafoundation.com/)
 - Lal Sabuj Society platform — Next.js 16, React 19, Prisma, multilingual (private codebase)
 
