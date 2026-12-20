@@ -20,17 +20,18 @@ I'm Faysal Molla, a full-stack JavaScript and AI developer based in Khulna, Bang
 ## Selected work
 
 - [AI Marketing SaaS](https://github.com/NextFaysal/ai-marketing-saas) — TypeScript Marketing OS monorepo: unified inbox, CRM, campaigns, commerce, analytics and billing
-- [YDSB website](https://ydsb.org/) — multilingual (EN+BN) Next.js site with admin dashboard, member/partner systems and donation campaigns for Youth Development for Sustainable Bangladesh
+- [YDSB website](https://demo.ydsb.org/) — multilingual (EN+BN) Next.js site with admin dashboard, member/partner systems and donation campaigns for Youth Development for Sustainable Bangladesh
 - [BloodFlow](https://github.com/NextFaysal/bloodflow-frontend) — blood donation platform with donor, admin, branch and foundation dashboards ([live](https://blood.faysal.cloud/))
 - [LikeLive](https://github.com/NextFaysal/likelive) — real-time video calling with LiveKit, AI transcription and cloud recording
 - [Advance Ecommerce](https://github.com/NextFaysal/advance-ecommerce) — Bangladesh-first ecommerce platform monorepo (in development)
-- [Kiron](https://kiron.com.bd/) — Bangla e-commerce storefront, my latest e-commerce project
+- [Kiron](https://demo.kiron.com.bd/) — Bangla e-commerce storefront, my latest e-commerce project
 - Organisation websites: [Coastal Aid](https://coastalaid.org/), [Greenman](https://greenmanbd.org/), [Nowsher Asiya Foundation](https://nowsherasiyafoundation.com/)
 - Lal Sabuj Society platform — Next.js 16, React 19, Prisma, multilingual (private codebase)
 
 ## Background
 
 - Founder, Qosprey (2023–present)
+- Website design & development since 2022; working with AI since early 2025
 - Part-time web designer, Lal Sabuj Society (2022–present)
 - Community volunteer, Kalia Upazila Blood Foundation (2019–present)
 
