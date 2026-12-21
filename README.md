@@ -5,7 +5,7 @@
 I'm Faysal Molla, a full-stack JavaScript and AI developer based in Khulna, Bangladesh. I founded Qosprey in January 2023. My work focuses on advanced AI agents for businesses — agents that handle research, customer support and operations workflows with human approval where it matters, not chatbots that only answer questions.
 
 - 🌐 Portfolio: [faysalmolla.me](https://faysalmolla.me/)
-- 💼 LinkedIn: [linkedin.com/in/faysalbd](https://www.linkedin.com/in/faysalbd/)
+- 💼 LinkedIn: [linkedin.com/in/faysal-molla-qosprey](https://www.linkedin.com/in/faysal-molla-qosprey/)
 - 🏢 Company: [Qosprey](https://qosprey.com/) · [Qosprey on LinkedIn](https://www.linkedin.com/company/qosprey/)
 - 📘 Facebook: [facebook.com/fm.faysal.bd](https://www.facebook.com/fm.faysal.bd/)
 - 📍 Khulna, Bangladesh — working with international clients
